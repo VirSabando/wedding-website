@@ -23,6 +23,16 @@ export const weddingData = {
     venueName: "Delegación Registro Provincial de las Personas",
     address: "Avenida San Martín 3466, Ingeniero White",
     mapsUrl: "https://maps.app.goo.gl/SdBs7ggSv7yU1ieB9",
+    howToGetOptions: [
+      {
+        from: "Bahía Blanca",
+        url: "https://www.google.com/maps/d/u/1/edit?mid=1KgLl6dZu39wkfbzknQf7t07JeKEtBWg&usp=sharing",
+      },
+      {
+        from: "Punta Alta",
+        url: "https://www.google.com/maps/d/u/1/edit?mid=1a41M55KY93uw40R3LIA_UesAzMx1LYk&usp=sharing",
+      },
+    ],
   },
 
   reception: {
@@ -31,6 +41,16 @@ export const weddingData = {
     venueName: "Único Eventos",
     address: "Río Bermejo S/N, Punta Alta",
     mapsUrl: "https://maps.app.goo.gl/7x5rHRgCfzH7r5K36",
+    howToGetOptions: [
+      {
+        from: "Bahía Blanca",
+        url: "https://www.google.com/maps/d/u/1/edit?mid=1K64rL8-9zhd6r1Tb_D7tMHFRT9fC4d0&usp=sharing",
+      },
+      {
+        from: "Punta Alta",
+        url: "https://www.google.com/maps/d/u/1/edit?mid=1PPcmqlkVp2o72rau-H-WSZQTx3zpdaE&usp=sharing",
+      },
+    ],
     sameAsVenue: false,
   },
 

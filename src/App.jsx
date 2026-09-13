@@ -5,6 +5,7 @@ import DressCode from './DressCode';
 import ImportantInfo from './ImportantInfo';
 import RSVP from './RSVP';
 import Checklist from './Checklist';
+import Playlist from './Playlist';
 import { weddingData } from './data';
 
 export default function App() {
@@ -21,7 +22,7 @@ export default function App() {
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
-    const sectionIds = ['home', 'when-where', 'dress-code', 'info', 'checklist', 'rsvp'];
+    const sectionIds = ['home', 'when-where', 'dress-code', 'info', 'checklist', 'playlist', 'rsvp'];
     const sections = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
     if (!sections.length) return;
 
@@ -46,6 +47,7 @@ export default function App() {
     { id: 'dress-code', label: 'Dress code' },
     { id: 'info',       label: 'Info importante' },
     { id: 'checklist',  label: 'Checklist' },
+    { id: 'playlist',   label: 'Playlist' },
     { id: 'rsvp',       label: 'Confirmación' },
   ];
 
@@ -133,6 +135,10 @@ export default function App() {
 
         <section id="checklist" className="section py-16">
           <Checklist />
+        </section>
+
+        <section id="playlist" className="section py-16">
+          <Playlist />
         </section>
 
         <section id="rsvp" className="section py-16">
