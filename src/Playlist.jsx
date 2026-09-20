@@ -1,8 +1,8 @@
 const playlistEmbedUrl =
-  'https://open.spotify.com/embed/playlist/1kRZXUJ5YLZ1D1fwJGfdYQ?utm_source=generator';
-const playlistUrl = 'https://open.spotify.com/playlist/1kRZXUJ5YLZ1D1fwJGfdYQ';
+  'https://open.spotify.com/embed/playlist/68jNyw4DoKG6IUt31o0eJ3?utm_source=generator&theme=0';
+const playlistUrl = 'https://open.spotify.com/playlist/68jNyw4DoKG6IUt31o0eJ3?si=1703986d2fba4094';
 const collaboratorUrl =
-  'https://open.spotify.com/playlist/1kRZXUJ5YLZ1D1fwJGfdYQ?si=29f9900175054bdd&pt=a28764aa7f5c89b07c424b39a04878f6';
+  'https://open.spotify.com/playlist/68jNyw4DoKG6IUt31o0eJ3?si=7zjQytx-QQaBLJoBvXKUjw&utm_source=copy-link&pt=110ea682084e51657fc84f805a8a5431&pi=LcAxj2ExRu6J0';
 
 export default function Playlist() {
   return (
@@ -29,9 +29,9 @@ export default function Playlist() {
           <div
             className="rounded-xl p-4 sm:p-5 lg:p-6 flex flex-col justify-between"
             style={{
-              background: '#283440',
-              border: '1px solid rgba(255, 255, 255, 0.12)',
-              boxShadow: 'inset 0 1px 0 rgba(255, 255, 255, 0.08)',
+              background: 'linear-gradient(160deg, #161616 0%, #222222 100%)',
+              border: '1px solid #3A3A3A',
+              boxShadow: 'inset 0 1px 0 rgba(255, 255, 255, 0.06)',
             }}
           >
             <div>
@@ -47,7 +47,7 @@ export default function Playlist() {
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center justify-center text-center text-sm font-semibold px-4 py-2.5 rounded-lg transition-all duration-300 hover:opacity-90 hover:-translate-y-0.5 shadow-sm"
-                style={{ background: '#475562', color: '#FFFFFF', border: '1px solid #5A6A78' }}
+                style={{ background: '#2B2B2B', color: '#FFFFFF', border: '1px solid #4A4A4A' }}
               >
                 Agregar canciones ↗
               </a>
@@ -56,7 +56,7 @@ export default function Playlist() {
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center justify-center text-center text-sm font-medium px-4 py-2.5 rounded-lg transition-all duration-300 hover:opacity-90 hover:-translate-y-0.5"
-                style={{ background: '#232323', color: '#F4F4F4', border: '1px solid #3A3A3A' }}
+                style={{ background: '#121212', color: '#F4F4F4', border: '1px solid #3A3A3A' }}
               >
                 Abrir playlist en Spotify
               </a>
@@ -68,7 +68,7 @@ export default function Playlist() {
             src={playlistEmbedUrl}
             width="100%"
             height="100%"
-            style={{ border: 0, borderRadius: '16px', minHeight: '352px', height: 'clamp(352px, 56vh, 460px)' }}
+            style={{ border: 0, borderRadius: '12px', minHeight: '352px', height: 'clamp(352px, 56vh, 460px)' }}
             allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
             loading="lazy"
           />
