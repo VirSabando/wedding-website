@@ -204,7 +204,8 @@ export default function Home() {
         </div>
       )}
 
-      {/* CTA */}
+      {/* CTA (oculto cuando el RSVP está cerrado) */}
+      {!weddingData.rsvpClosed && (
       <a
         href="#rsvp"
         className="mt-8 md:mt-12 inline-block px-7 md:px-8 py-2.5 md:py-3 rounded-full text-sm font-semibold tracking-widest transition-all hover:opacity-80 hover:-translate-y-0.5"
@@ -217,6 +218,8 @@ export default function Home() {
       >
         Confirmar asistencia
       </a>
+
+      )}
 
       {/* Ornament bottom */}
       <p className="ornament mt-6 md:mt-14" style={{ color: '#fff8ef' }}>✦ ✦ ✦</p>

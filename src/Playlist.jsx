@@ -2,7 +2,7 @@ const playlistEmbedUrl =
   'https://open.spotify.com/embed/playlist/68jNyw4DoKG6IUt31o0eJ3?utm_source=generator&theme=0';
 const playlistUrl = 'https://open.spotify.com/playlist/68jNyw4DoKG6IUt31o0eJ3?si=1703986d2fba4094';
 const collaboratorUrl =
-  'https://open.spotify.com/playlist/68jNyw4DoKG6IUt31o0eJ3?si=7zjQytx-QQaBLJoBvXKUjw&utm_source=copy-link&pt=110ea682084e51657fc84f805a8a5431&pi=LcAxj2ExRu6J0';
+  'https://open.spotify.com/playlist/68jNyw4DoKG6IUt31o0eJ3?si=5c144520c8df4b74&pt=6330a558ab1ecc556a6e08d829719fe6';
 
 export default function Playlist() {
   return (

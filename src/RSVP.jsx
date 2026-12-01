@@ -126,7 +126,7 @@ function getSuccessGraphic() {
   };
 }
 
-export default function RSVP() {
+function RSVPForm() {
   const [successGraphic] = useState(() => getSuccessGraphic());
   const [invitations, setInvitations] = useState(weddingData.rsvpInvitations || []);
   const [loadingInvitations, setLoadingInvitations] = useState(false);
@@ -599,4 +599,39 @@ export default function RSVP() {
       )}
     </div>
   );
+}
+
+function RSVPClosed() {
+  return (
+    <div className="max-w-4xl mx-auto px-4 sm:px-6">
+      <div className="text-center mb-10">
+        <p className="section-label mb-2">Confirmación</p>
+        <h2 className="wedding-title text-4xl sm:text-5xl" style={{ color: 'var(--brown)' }}>
+          Confirmación cerrada
+        </h2>
+      </div>
+
+      <div
+        className="rounded-2xl p-8 sm:p-12 text-center max-w-2xl mx-auto"
+        style={{
+          background: 'var(--surface)',
+          border: '1px solid var(--border-color)',
+          boxShadow: '0 18px 40px rgba(71, 47, 31, 0.08)',
+        }}
+      >
+        <p className="ornament mb-4" style={{ color: 'var(--sage)' }}>✦ ✦ ✦</p>
+        <p
+          className="wedding-heading text-xl sm:text-2xl leading-relaxed"
+          style={{ color: 'var(--brown)' }}
+        >
+          El período para confirmar asistencia cerró, ante cualquier inquietud contactanos!
+        </p>
+        <p className="ornament mt-4" style={{ color: 'var(--sage)' }}>✦ ✦ ✦</p>
+      </div>
+    </div>
+  );
+}
+
+export default function RSVP() {
+  return weddingData.rsvpClosed ? <RSVPClosed /> : <RSVPForm />;
 }

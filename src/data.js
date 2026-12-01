@@ -19,7 +19,7 @@ export const weddingData = {
 
   ceremony: {
     date: "Viernes 12 de febrero",
-    time: "Horario a confirmar",
+    time: "11:30 hs",
     venueName: "Delegación Registro Provincial de las Personas",
     address: "Avenida San Martín 3466, Ingeniero White",
     mapsUrl: "https://maps.app.goo.gl/SdBs7ggSv7yU1ieB9",
@@ -53,6 +53,9 @@ export const weddingData = {
     ],
     sameAsVenue: false,
   },
+
+  // Si es true, el formulario de RSVP se reemplaza por un aviso de cierre.
+  rsvpClosed: true,
 
   // Lista rápida para que el RSVP detecte cuántas personas tiene cada invitación.
   // Podés tener grupos de 1, 2 o más personas, siempre con nombres exactos.
